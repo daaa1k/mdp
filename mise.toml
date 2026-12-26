@@ -2,9 +2,9 @@
 install_before = "5d"
 
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 golangci-lint = "2.15.0"
-prek = "0.6.0"
+prek = "0.6.2"
 
 [tasks.test]
 run = "go test ./... -coverprofile=coverage.out -covermode=count -count=1"
