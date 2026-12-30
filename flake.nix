@@ -156,7 +156,7 @@
           #   1. Set vendorHash to pkgs.lib.fakeHash
           #   2. Run: nix build .#mdp 2>&1 | grep 'got:'
           #   3. Replace the value below with the hash shown in 'got:'
-          vendorHash = "sha256-cCrkjbIWGv7m4Z4aFWr2A1+au81rvjjEmhIiWoiN53c=";
+          vendorHash = "sha256-qigd1jgpR4cLGg3doTbPU30NGK561kzmqJYN6QyfhtI=";
 
           ldflags = ["-s" "-w" "-X main.version=${version}"];
 
