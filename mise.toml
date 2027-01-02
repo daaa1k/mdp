@@ -3,7 +3,7 @@ install_before = "5d"
 
 [tools]
 go = "1.27.5"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 prek = "0.6.2"
 
 [tasks.test]
